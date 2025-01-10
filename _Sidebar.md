@@ -1,3 +1,8 @@
 # Plugin Description / 목차
 
-### [Home](https://github.com/Cupelt/PrismAnchor/wiki) ([한](https://github.com/Cupelt/PrismAnchor/wiki/Home_kr))
+### [Main Page](https://github.com/Cupelt/PrismAnchor/wiki) ([한](https://github.com/Cupelt/PrismAnchor/wiki/Home_kr))
+
+## 🏃‍♂️ Getting Started
+### Setup
+- First steps([한](https://github.com/Cupelt/PrismAnchor/wiki/Installations))
+- Implementation JavaPlugin([한](https://github.com/Cupelt/PrismAnchor/wiki/Implementatation-JavaPlugin))
