@@ -4,5 +4,5 @@
 
 ## 🏃‍♂️ Getting Started
 ### Setup
-- First steps([한](https://github.com/Cupelt/PrismAnchor/wiki/Installations))
-- Implementation JavaPlugin([한](https://github.com/Cupelt/PrismAnchor/wiki/Implementatation-JavaPlugin))
+- First steps([한](https://github.com/Cupelt/PrismAnchor/wiki/Installations_kr))
+- Implementation JavaPlugin([한](https://github.com/Cupelt/PrismAnchor/wiki/Implementatation-JavaPlugin_kr))
