@@ -87,19 +87,26 @@ public class SubCommand implements CommandPerformer, CommandTabCompleter {
 
 ### Register Command
 명령어를 만들었으면 등록을 해줘야겠죠?
-```java
-Command command = new Command();
 
-CommandBuilder options = command.getCommandOptions();
-plugin.getCommand(options.getName()).setExecutor(command);
+등록에는 2가지 방법이 있습니다
+- 1\. PrismAnchorAPI 가 자동으로 등록해주는 방식
+```java
+@AutoRegister(registerType = RegisterType.COMMAND)
+public class Command extends AbstractCommand implements CommandPerformer {
+...
+```
+- 2\. `CommandUtils` 로 등록해주는 방식
+```java
+CommandUtils.register(new Command());
 ```
 
-**꽤나 원시적인 방법니다.**
+PrismAnchorAPI는 `AutoRegister` 를 통해 자동으로 명령어를 등록할 수 있습니다.
 
-하지만 괜찮습니다! 다음 챕터인 [Auto Register](https://github.com/Cupelt/PrismAnchor/wiki/Auto-Register_kr) 에서 위와 같은 등록 방식은 사용하지 않게 될 테니까요!
+자세한 기능은 따로 [Auto Register](https://github.com/Cupelt/PrismAnchor/wiki/Auto-Register_kr) 에서 확인 할 수 있습니다.
 
 ## 완성된 예제
 ```java
+@AutoRegister(registerType = RegisterType.COMMAND)
 public class Command extends AbstractCommand implements CommandPerformer {
     @Override
     public CommandBuilder getCommandOptions() {
