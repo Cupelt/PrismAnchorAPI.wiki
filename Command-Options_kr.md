@@ -62,7 +62,7 @@ public class Command extends AbstractCommand implements CommandPerformer {
 
 ## CommandTabCompleter
 `CommandTabCompleter` 는 커맨드 자동완성을 담당합니다.
-```
+```java
 public class SubCommand implements CommandPerformer, CommandTabCompleter {
     @Override
     public void perform(CommandSender sender, String[] args) {
@@ -84,6 +84,19 @@ public class SubCommand implements CommandPerformer, CommandTabCompleter {
 
 `AutoTabComplete` 는 따로 설정하지 않아도 작동하나. 사용하기 싫은 경우 (SubCommand 목록을 숨기고 싶을때)
 - `CommandBuilder#setAutoTabGenerate(boolean)` 을 통해 비활성화 할 수 있습니다.
+
+### Register Command
+명령어를 만들었으면 등록을 해줘야겠죠?
+```java
+Command command = new Command();
+
+CommandBuilder options = command.getCommandOptions();
+plugin.getCommand(options.getName()).setExecutor(command);
+```
+
+**꽤나 원시적인 방법니다.**
+
+하지만 괜찮습니다! 다음 챕터인 [Auto Register](https://github.com/Cupelt/PrismAnchor/wiki/Auto-Register_kr) 에서 위와 같은 등록 방식은 사용하지 않게 될 테니까요!
 
 ## 완성된 예제
 ```java
