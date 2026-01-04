@@ -85,7 +85,7 @@ public class SubCommand implements CommandPerformer, CommandTabCompleter {
 `AutoTabComplete` 는 따로 설정하지 않아도 작동하나. 사용하기 싫은 경우 (SubCommand 목록을 숨기고 싶을때)
 - `CommandBuilder#setAutoTabGenerate(boolean)` 을 통해 비활성화 할 수 있습니다.
 
-### Register Command
+## Register Command
 명령어를 만들었으면 등록을 해줘야겠죠?
 
 등록에는 2가지 방법이 있습니다
