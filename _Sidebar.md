@@ -8,6 +8,7 @@
   - Command Options ([한](https://github.com/Cupelt/PrismAnchor/wiki/Command-Options_kr))
   - Custom Inventory ([한](https://github.com/Cupelt/PrismAnchor/wiki/Custom-Inventory_kr))
     - Item Executor ([한](https://github.com/Cupelt/PrismAnchor/wiki/Item-Executor_kr))
+    - Pagination Inventory ([한](https://github.com/Cupelt/PrismAnchor/wiki/Pagination-Inventory_kr))
     - Inventory Templates ([한](https://github.com/Cupelt/PrismAnchor/wiki/Inventory-Templates_kr))
 - Usage Utils ([한](https://github.com/Cupelt/PrismAnchor/wiki/Usage-Utils_kr))
   - Component ([한](https://github.com/Cupelt/PrismAnchor/wiki/Component_kr))
