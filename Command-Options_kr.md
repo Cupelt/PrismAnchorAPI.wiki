@@ -22,7 +22,7 @@ public class Command extends AbstractCommand implements CommandPerformer {
 
 기본적인 형태는 다음과 같습니다
 ```java
-new CommandBuilder("test", Command.class)
+CommandBuilder.create("test", Command.class)
     .setDescription("This is TestCommand")
     .addSubCommand(new CommandBuilder("A", SubCommand.class)
             .setTabCompletion(SubCommand.class)
@@ -30,7 +30,7 @@ new CommandBuilder("test", Command.class)
     .addSubCommand(new CommandBuilder("inventory", InventoryCommand.class));
 ```
 하나씩 설명하자면 다음과 같습니다.
-- `new CommandBuilder("test", Command.class)`
+- `CommandBuilder.create("test", Command.class)`
   - CommandBuilder의 생성자 입니다
     - name: 커맨드의 이름입니다. 예를 들어 `"test"` 로 생성했다면 다음과 같이 사용할 수 있습니다 `./test`
     - performer: 명령어의 실행자입니다. 이 부분이 실질적 명령어 실행을 담당하게 됩니다.
@@ -50,7 +50,7 @@ new CommandBuilder("test", Command.class)
 public class Command extends AbstractCommand implements CommandPerformer {
     @Override
     public CommandBuilder getCommandOptions() {
-        new CommandBuilder("test", Command.class)
+        CommandBuilder.create("test", Command.class)
     }
 
     @Override
@@ -91,13 +91,13 @@ public class SubCommand implements CommandPerformer, CommandTabCompleter {
 등록에는 2가지 방법이 있습니다
 - 1\. PrismAnchorAPI 가 자동으로 등록해주는 방식
 ```java
-@AutoRegister(registerType = RegisterType.COMMAND)
+@CommandRegister
 public class Command extends AbstractCommand implements CommandPerformer {
 ...
 ```
 - 2\. `CommandUtils` 로 등록해주는 방식
 ```java
-CommandUtils.register(new Command());
+CommandUtils.register(Command.class);
 ```
 
 PrismAnchorAPI는 `AutoRegister` 를 통해 자동으로 명령어를 등록할 수 있습니다.
@@ -110,9 +110,9 @@ PrismAnchorAPI는 `AutoRegister` 를 통해 자동으로 명령어를 등록할 
 public class Command extends AbstractCommand implements CommandPerformer {
     @Override
     public CommandBuilder getCommandOptions() {
-        return new CommandBuilder("test", Command.class)
+        return CommandBuilder.create("test", Command.class)
                 .setDescription("This is TestCommand")
-                .addSubCommand(new CommandBuilder("A", SubCommand.class)
+                .addSubCommand(CommandBuilder.create("A", SubCommand.class)
                         .setTabCompletion(SubCommand.class)
                 )
     }
