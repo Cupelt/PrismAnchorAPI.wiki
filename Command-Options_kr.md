@@ -106,7 +106,7 @@ PrismAnchorAPI는 `AutoRegister` 를 통해 자동으로 명령어를 등록할 
 
 ## 완성된 예제
 ```java
-@AutoRegister(registerType = RegisterType.COMMAND)
+@CommandRegister
 public class Command extends AbstractCommand implements CommandPerformer {
     @Override
     public CommandBuilder getCommandOptions() {
