@@ -24,10 +24,10 @@ public class Command extends AbstractCommand implements CommandPerformer {
 ```java
 CommandBuilder.create("test", Command.class)
     .setDescription("This is TestCommand")
-    .addSubCommand(new CommandBuilder("A", SubCommand.class)
+    .addSubCommand(CommandBuilder.create("A", SubCommand.class)
             .setTabCompletion(SubCommand.class)
     )
-    .addSubCommand(new CommandBuilder("inventory", InventoryCommand.class));
+    .addSubCommand(CommandBuilder.create("inventory", InventoryCommand.class));
 ```
 하나씩 설명하자면 다음과 같습니다.
 - `CommandBuilder.create("test", Command.class)`
